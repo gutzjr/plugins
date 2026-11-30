@@ -1,0 +1,21 @@
+{
+  "name": "google-analytics",
+  "displayName": "Google Analytics and Search Console, read-only",
+  "version": "0.2.0",
+  "description": "Gives Claude Code and Codex agents two read-only sources with one service account key: the report tools of Google's Analytics MCP server for a Google Analytics 4 account (sessions, events and key events by source, medium and campaign), and Google Search results from Search Console (clicks, impressions, click-through rate and position by search term and page). It changes nothing in either. Needs Python 3.10 or later with pipx, a Google Cloud project ID and a service account key with the Viewer role on the Analytics property; for Search Console, the same account as a user of the property.",
+  "author": {
+    "name": "LibraOS"
+  },
+  "userConfig": {
+    "ga_credentials": {
+      "type": "string",
+      "title": "Service account key",
+      "description": "The whole JSON key of a Google Cloud service account that has the Viewer role on the Google Analytics property and, for Search Console, is a user of the Search Console property. LibraOS Next keeps it as a secret and gives each server a file holding it; in Claude Code itself, give the path of a file that holds it (mode 600)."
+    },
+    "ga_project": {
+      "type": "string",
+      "title": "Google Cloud project ID",
+      "description": "The ID of the Google Cloud project that has the Google Analytics Admin API and Data API turned on (and the Google Search Console API, to read Search Console), such as my-project-123456."
+    }
+  }
+}

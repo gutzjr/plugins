@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 2,
+  "setup": {
+    "command": [
+      "python3",
+      "check_google_analytics.py"
+    ],
+    "description": "Checks that pipx is installed and on PATH and that Python is 3.10 or later, by running pipx --version. It downloads nothing and needs no disk; pipx downloads Google's Analytics server, and google-auth and requests for the Search Console server, the first time an agent starts them."
+  },
+  "secretFiles": [
+    "ga_credentials"
+  ]
+}

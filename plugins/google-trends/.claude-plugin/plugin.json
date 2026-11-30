@@ -1,0 +1,16 @@
+{
+  "name": "google-trends",
+  "displayName": "Google Trends through SerpApi, read-only",
+  "version": "0.1.0",
+  "description": "Gives Claude Code and Codex agents Google Trends data, bought from SerpApi: interest over time for up to five search terms, related and rising searches, and interest by region. Every call sends its search terms to serpapi.com and uses one search of your SerpApi plan (the free plan has 250 a month). Needs Python 3 and a SerpApi key.",
+  "author": {
+    "name": "LibraOS"
+  },
+  "userConfig": {
+    "serpapi_key": {
+      "type": "string",
+      "title": "SerpApi key",
+      "description": "Your private API key from serpapi.com (Your account → API key). LibraOS Next keeps it as a secret and gives the server a file holding it; in Claude Code itself, give the path of a file that holds it (mode 600)."
+    }
+  }
+}
