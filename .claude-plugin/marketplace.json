@@ -28,6 +28,50 @@
           "LICENSE"
         ]
       }
+    },
+    {
+      "name": "google-analytics",
+      "displayName": "Google Analytics and Search Console, read-only",
+      "version": "0.2.0",
+      "description": "Gives Claude Code and Codex agents two read-only sources with one service account key: the report tools of Google's Analytics MCP server for a Google Analytics 4 account (sessions, events and key events by source, medium and campaign), and Google Search results from Search Console (clicks, impressions, click-through rate and position by search term and page). It changes nothing in either. Needs Python 3.10 or later with pipx, a Google Cloud project ID and a service account key with the Viewer role on the Analytics property; for Search Console, the same account as a user of the property.",
+      "author": {
+        "name": "LibraOS"
+      },
+      "license": "MIT",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/libraos/plugins",
+        "path": "plugins/google-analytics",
+        "sha": "cb623637c56f689a5f5a5522008f9158b8c9f5b9"
+      },
+      "libraos": {
+        "reviewedAt": "2026-11-30",
+        "notices": [
+          "LICENSE"
+        ]
+      }
+    },
+    {
+      "name": "google-trends",
+      "displayName": "Google Trends through SerpApi, read-only",
+      "version": "0.1.0",
+      "description": "Gives Claude Code and Codex agents Google Trends data, bought from SerpApi: interest over time for up to five search terms, related and rising searches, and interest by region. Every call sends its search terms to serpapi.com and uses one search of your SerpApi plan (the free plan has 250 a month). Needs Python 3 and a SerpApi key.",
+      "author": {
+        "name": "LibraOS"
+      },
+      "license": "MIT",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/libraos/plugins",
+        "path": "plugins/google-trends",
+        "sha": "cb623637c56f689a5f5a5522008f9158b8c9f5b9"
+      },
+      "libraos": {
+        "reviewedAt": "2026-11-30",
+        "notices": [
+          "LICENSE"
+        ]
+      }
     }
   ]
 }

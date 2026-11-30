@@ -7,6 +7,8 @@ The catalogue lists each plugin with the one commit that was reviewed. The app i
 | Plugin | What it does |
 |---|---|
 | [Local redaction](plugins/redact) | Replaces names, contact details, ID numbers and credentials in a message and its attachments with placeholders before it is sent, on your own computer. Word documents and PDFs with a text layer go as redacted text. |
+| [Google Analytics and Search Console, read-only](plugins/google-analytics) | Gives agents Google Analytics 4 reports and Google Search results from Search Console with one service account key: sessions and key events by source, medium and campaign; clicks, impressions and position by search term and page. It changes nothing in either. Needs Python 3.10+ with pipx. |
+| [Google Trends through SerpApi, read-only](plugins/google-trends) | Gives agents Google Trends data bought from SerpApi: interest over time for up to five search terms, related and rising searches, interest by region. Each call sends its search terms to serpapi.com and uses one search of your SerpApi plan. Needs Python 3 and a SerpApi key. |
 
 A plugin is a Claude Code plugin folder (`.claude-plugin/plugin.json`, and `.mcp.json` for MCP servers), with an `agentd-plugin.json` beside it for what only LibraOS Next runs: setup, which settings are secrets kept as files, and a `before-send` hook, a command that reads one JSON object on stdin and prints one decision on stdout: pass, rewrite or block. Anything else stops the send.
 

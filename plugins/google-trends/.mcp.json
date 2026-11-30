@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "google-trends": {
+      "command": "python3",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/trends_mcp.py"
+      ],
+      "env": {
+        "SERPAPI_API_KEY_FILE": "${user_config.serpapi_key}"
+      }
+    }
+  }
+}
